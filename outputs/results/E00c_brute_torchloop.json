@@ -1,0 +1,32 @@
+{
+ "run_id": "E00c_brute_torchloop",
+ "method": "brute",
+ "params": {
+  "impl": "torch_loop",
+  "seed": 0
+ },
+ "device": "cuda",
+ "seed": 0,
+ "estimated": true,
+ "n_queries": 5000,
+ "build_s": 0.02702030900036334,
+ "query_s": 579.6518824801205,
+ "total_s": 579.6789027891209,
+ "repeats": [
+  579.6060362999742,
+  579.6938086199771,
+  579.6518824801205
+ ],
+ "build_repeats": [
+  0.02702030900036334
+ ],
+ "env": {
+  "cpu_threads": 20,
+  "numpy": "2.5.0",
+  "torch": "2.12.1+cu130",
+  "sklearn": "1.9.0",
+  "python": "3.13.13",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+ },
+ "timestamp": "2026-12-16 21:54"
+}

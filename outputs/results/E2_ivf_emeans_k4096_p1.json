@@ -1,0 +1,49 @@
+{
+ "run_id": "E2_ivf_emeans_k4096_p1",
+ "method": "ivf",
+ "params": {
+  "K": 4096,
+  "trainer": "emeans",
+  "nprobe": 1,
+  "mode": "approx",
+  "seed": 0
+ },
+ "device": "cuda",
+ "seed": 0,
+ "estimated": false,
+ "n_queries": 900000,
+ "build_s": 1.0259779479999906,
+ "query_s": 2.54500009100002,
+ "total_s": 3.5709780390000105,
+ "repeats": [
+  2.5568613089999417,
+  2.54500009100002,
+  2.53819007900006
+ ],
+ "build_repeats": [
+  1.0259779479999906
+ ],
+ "roc_auc": 0.839835655706368,
+ "pr_auc": 0.5401514373345531,
+ "f1_tnr95": 0.5209478381719267,
+ "acc_tnr95": 0.9237833333333333,
+ "threshold_tnr95": 0.001293693552725017,
+ "d_roc_auc_vs_E02": -0.0014942313991451739,
+ "d_pr_auc_vs_E02": -0.002458706617428086,
+ "d_f1_tnr95_vs_E02": -0.0011669156976318318,
+ "d_acc_tnr95_vs_E02": -0.00012777777777783772,
+ "speed_ref": "E10_brute_gpubatch",
+ "speedup": 1.083422803149881,
+ "recall1_vs_E02": 0.5859855555555555,
+ "max_abs_diff_vs_E02": 0.002330285497009754,
+ "n_below_exact": 0,
+ "env": {
+  "cpu_threads": 20,
+  "numpy": "2.4.6",
+  "torch": "2.11.0+cu130",
+  "sklearn": "1.9.1",
+  "python": "3.13.11",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+ },
+ "timestamp": "2026-12-16 15:31"
+}

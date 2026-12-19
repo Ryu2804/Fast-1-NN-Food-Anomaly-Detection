@@ -1,0 +1,31 @@
+{
+ "run_id": "E00a_brute_numpyloopaxis0",
+ "method": "brute",
+ "params": {
+  "impl": "numpy_loop_axis0",
+  "seed": 0
+ },
+ "device": "cpu",
+ "seed": 0,
+ "estimated": true,
+ "n_queries": 500,
+ "build_s": 1.1033000191673636e-05,
+ "query_s": 23216.88226500046,
+ "total_s": 23216.88227603346,
+ "repeats": [
+  22943.493046800177,
+  23672.638350000307,
+  23216.88226500046
+ ],
+ "build_repeats": [
+  1.1033000191673636e-05
+ ],
+ "env": {
+  "cpu_threads": 20,
+  "numpy": "2.5.0",
+  "torch": "2.12.1+cu130",
+  "sklearn": "1.9.0",
+  "python": "3.13.13"
+ },
+ "timestamp": "2026-12-16 21:53"
+}

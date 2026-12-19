@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.npy binary
+*.pdf binary
+*.png binary
+*.otf binary
+*.ipynb linguist-generated

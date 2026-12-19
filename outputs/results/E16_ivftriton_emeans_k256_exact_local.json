@@ -1,0 +1,52 @@
+{
+ "run_id": "E16_ivftriton_emeans_k256_exact_local",
+ "method": "ivf_triton",
+ "params": {
+  "K": 256,
+  "trainer": "emeans",
+  "nprobe": 4,
+  "mode": "exact",
+  "seed": 0
+ },
+ "device": "cuda",
+ "seed": 0,
+ "estimated": false,
+ "n_queries": 900000,
+ "build_s": 0.18950672299979487,
+ "query_s": 1.5912112559999514,
+ "total_s": 1.7807179789997463,
+ "repeats": [
+  1.589234906998172,
+  1.5912112559999514,
+  1.5913264279988653
+ ],
+ "build_repeats": [
+  0.5001016560017888,
+  0.1883743329999561,
+  0.18950672299979487
+ ],
+ "roc_auc": 0.8413298871055132,
+ "pr_auc": 0.5426101439519811,
+ "f1_tnr95": 0.5221147538695585,
+ "acc_tnr95": 0.9239111111111111,
+ "threshold_tnr95": 0.001262604258954525,
+ "d_roc_auc_vs_E02": 0.0,
+ "d_pr_auc_vs_E02": 0.0,
+ "d_f1_tnr95_vs_E02": 0.0,
+ "d_acc_tnr95_vs_E02": 0.0,
+ "speed_ref": "E02_brute_gpubatch",
+ "speedup": 11.521536320717372,
+ "query_speedup": 12.879045100847971,
+ "recall1_vs_E02": 1.0,
+ "max_abs_diff_vs_E02": 0.0,
+ "n_below_exact": 0,
+ "env": {
+  "cpu_threads": 20,
+  "numpy": "2.5.0",
+  "torch": "2.12.1+cu130",
+  "sklearn": "1.9.0",
+  "python": "3.13.13",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+ },
+ "timestamp": "2026-12-19 20:04"
+}

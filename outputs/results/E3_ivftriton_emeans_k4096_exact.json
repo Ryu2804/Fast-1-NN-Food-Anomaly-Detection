@@ -1,0 +1,50 @@
+{
+ "run_id": "E3_ivftriton_emeans_k4096_exact",
+ "method": "ivf_triton",
+ "params": {
+  "K": 4096,
+  "trainer": "emeans",
+  "nprobe": 4,
+  "mode": "exact",
+  "seed": 0
+ },
+ "device": "cuda",
+ "seed": 0,
+ "estimated": false,
+ "n_queries": 900000,
+ "build_s": 1.6583024350002233,
+ "query_s": 1.2372415670001828,
+ "total_s": 2.895544002000406,
+ "repeats": [
+  1.2416311990000395,
+  1.2282677810003406,
+  1.2372415670001828
+ ],
+ "build_repeats": [
+  1.6583024350002233
+ ],
+ "roc_auc": 0.8413298871055132,
+ "pr_auc": 0.5426101439519811,
+ "f1_tnr95": 0.5221147538695585,
+ "acc_tnr95": 0.9239111111111111,
+ "threshold_tnr95": 0.001262604258954525,
+ "d_roc_auc_vs_E02": 0.0,
+ "d_pr_auc_vs_E02": 0.0,
+ "d_f1_tnr95_vs_E02": 0.0,
+ "d_acc_tnr95_vs_E02": 0.0,
+ "speed_ref": "E10_brute_gpubatch",
+ "speedup": 1.3361492812152793,
+ "query_speedup": 3.0920872568771784,
+ "recall1_vs_E02": 1.0,
+ "max_abs_diff_vs_E02": 0.0,
+ "n_below_exact": 0,
+ "env": {
+  "cpu_threads": 20,
+  "numpy": "2.4.6",
+  "torch": "2.11.0+cu130",
+  "sklearn": "1.9.1",
+  "python": "3.13.11",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+ },
+ "timestamp": "2026-12-16 15:51"
+}

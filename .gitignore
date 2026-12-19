@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Course data (about 152 MB, one file is above the 100 MB GitHub limit), see data/README.md
+data/*
+!data/README.md
+
+# Generated files; only the result JSONs are kept as evidence for docs/experiments.md
+outputs/*
+!outputs/results/
+
+# Local only: other projects, old drafts, the lecturer's assignment brief
+contoh/
+archive/
+docs/*.docx
+report/template.pdf
+
+# Editors, OS, secrets
+.vscode/
+.idea/
+.DS_Store
+.env
+CLAUDE.md
+AGENTS.md

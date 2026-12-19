@@ -1,0 +1,30 @@
+{
+ "run_id": "E12_brute_torchloop",
+ "method": "brute",
+ "params": {
+  "impl": "torch_loop",
+  "seed": 0
+ },
+ "device": "cuda",
+ "seed": 0,
+ "estimated": true,
+ "n_queries": 20000,
+ "build_s": 0.04312080599999035,
+ "query_s": 85.13550733500011,
+ "total_s": 85.1786281410001,
+ "repeats": [
+  85.13550733500011
+ ],
+ "build_repeats": [
+  0.04312080599999035
+ ],
+ "env": {
+  "cpu_threads": 20,
+  "numpy": "2.4.6",
+  "torch": "2.11.0+cu130",
+  "sklearn": "1.9.1",
+  "python": "3.13.11",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+ },
+ "timestamp": "2026-12-16 15:21"
+}

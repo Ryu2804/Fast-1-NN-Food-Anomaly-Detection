@@ -1,0 +1,44 @@
+{
+ "run_id": "E10_brute_gpubatch",
+ "method": "brute",
+ "params": {
+  "impl": "gpu_batch",
+  "seed": 0
+ },
+ "device": "cuda",
+ "seed": 0,
+ "estimated": false,
+ "n_queries": 900000,
+ "build_s": 0.0432201540000392,
+ "query_s": 3.825658883000017,
+ "total_s": 3.868879037000056,
+ "repeats": [
+  3.8305480829999965,
+  3.825658883000017,
+  3.8213292249999995
+ ],
+ "build_repeats": [
+  0.0432201540000392
+ ],
+ "roc_auc": 0.8413298871055132,
+ "pr_auc": 0.5426101439519811,
+ "f1_tnr95": 0.5221147538695585,
+ "acc_tnr95": 0.9239111111111111,
+ "threshold_tnr95": 0.001262604258954525,
+ "d_roc_auc_vs_E02": 0.0,
+ "d_pr_auc_vs_E02": 0.0,
+ "d_f1_tnr95_vs_E02": 0.0,
+ "d_acc_tnr95_vs_E02": 0.0,
+ "recall1_vs_E02": 1.0,
+ "max_abs_diff_vs_E02": 0.0,
+ "n_below_exact": 0,
+ "env": {
+  "cpu_threads": 20,
+  "numpy": "2.4.6",
+  "torch": "2.11.0+cu130",
+  "sklearn": "1.9.1",
+  "python": "3.13.11",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+ },
+ "timestamp": "2026-12-16 15:21"
+}

@@ -1,0 +1,30 @@
+{
+ "run_id": "E13a_brute_numpyloopaxis0",
+ "method": "brute",
+ "params": {
+  "impl": "numpy_loop_axis0",
+  "seed": 0
+ },
+ "device": "cuda",
+ "seed": 0,
+ "estimated": true,
+ "n_queries": 1000,
+ "build_s": 2.330899997105007e-05,
+ "query_s": 55974.52571580005,
+ "total_s": 55974.525739109056,
+ "repeats": [
+  55974.52571580005
+ ],
+ "build_repeats": [
+  2.330899997105007e-05
+ ],
+ "env": {
+  "cpu_threads": 20,
+  "numpy": "2.4.6",
+  "torch": "2.11.0+cu130",
+  "sklearn": "1.9.1",
+  "python": "3.13.11",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+ },
+ "timestamp": "2026-12-16 15:29"
+}
